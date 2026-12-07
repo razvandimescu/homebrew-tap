@@ -5,21 +5,21 @@
 class Peekm < Formula
   desc "Track every AI coding session across all your projects in real time"
   homepage "https://github.com/razvandimescu/peekm"
-  version "0.1.37"
+  version "0.1.38"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/razvandimescu/peekm/releases/download/v0.1.37/peekm_0.1.37_darwin_amd64.tar.gz"
-      sha256 "5d5bd55be4ec398484ae01c5218f14703aec259f5dfa1db726c2c20480c0ea5b"
+      url "https://github.com/razvandimescu/peekm/releases/download/v0.1.38/peekm_0.1.38_darwin_amd64.tar.gz"
+      sha256 "fbce3ebf4da27135e178618c6fc398836fb90d34dbc912f3a5858517c9c2a137"
 
       define_method(:install) do
         bin.install "peekm"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/razvandimescu/peekm/releases/download/v0.1.37/peekm_0.1.37_darwin_arm64.tar.gz"
-      sha256 "124846b17b79309645df7e624ece6a959de222dd6adc49fa190f76c4d737006d"
+      url "https://github.com/razvandimescu/peekm/releases/download/v0.1.38/peekm_0.1.38_darwin_arm64.tar.gz"
+      sha256 "6ba4ee2f821ff0b0dc78d8faa3a1f22cac4b078cc082a5b3bd40e9aa641326ef"
 
       define_method(:install) do
         bin.install "peekm"
@@ -29,15 +29,15 @@ class Peekm < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/razvandimescu/peekm/releases/download/v0.1.37/peekm_0.1.37_linux_amd64.tar.gz"
-      sha256 "290b7adaa8e01ed58dad295e42747b404e9b1e09504b60494d6231fa556c8dc3"
+      url "https://github.com/razvandimescu/peekm/releases/download/v0.1.38/peekm_0.1.38_linux_amd64.tar.gz"
+      sha256 "bea6511020db50678822eadddc4a1034f867fcbb5527e0579ff1df8f229a7732"
       define_method(:install) do
         bin.install "peekm"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/razvandimescu/peekm/releases/download/v0.1.37/peekm_0.1.37_linux_arm64.tar.gz"
-      sha256 "743718ccee734229de7c5e0a98caa5782d8dbda1d775b41af16079a2ba31a77f"
+      url "https://github.com/razvandimescu/peekm/releases/download/v0.1.38/peekm_0.1.38_linux_arm64.tar.gz"
+      sha256 "d42c3ace2b321bc3a67c33eb971b1554eb88dd620c3d2e0b966b390ee249ce36"
       define_method(:install) do
         bin.install "peekm"
       end
