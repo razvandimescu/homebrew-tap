@@ -2,25 +2,25 @@ class Numa < Formula
   desc "Portable DNS resolver with ad blocking, .numa local service proxy, and developer overrides"
   homepage "https://github.com/razvandimescu/numa"
   license "MIT"
-  version "0.25.2"
+  version "0.25.3"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/razvandimescu/numa/releases/download/v0.25.2/numa-macos-aarch64.tar.gz"
-      sha256 "dc1af02e8a470f5c175a219fe299ef6bc5709c15afc339190f5b18b63c5297a9"
+      url "https://github.com/razvandimescu/numa/releases/download/v0.25.3/numa-macos-aarch64.tar.gz"
+      sha256 "63a92b7299e1b7e4499e79dd8834d9bfb7102dea6554c39e4b311a3336b206ab"
     else
-      url "https://github.com/razvandimescu/numa/releases/download/v0.25.2/numa-macos-x86_64.tar.gz"
-      sha256 "560a53f309daa7e7d95dff4d560a95ba08f727e0e9a73172dfc6e5a0b6469db9"
+      url "https://github.com/razvandimescu/numa/releases/download/v0.25.3/numa-macos-x86_64.tar.gz"
+      sha256 "93803f61ae9efe52a40c74511cf3fa1a41729e1ec536bcfd56c218daa2c6f148"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/razvandimescu/numa/releases/download/v0.25.2/numa-linux-aarch64.tar.gz"
-      sha256 "dac50032c05f6ee406a6e629d7975ed1e3acfb9b14ebca27ad3827de21116c37"
+      url "https://github.com/razvandimescu/numa/releases/download/v0.25.3/numa-linux-aarch64.tar.gz"
+      sha256 "1e005b52b91d567cc2252bfc80525720f279beead5243f8443cc4e1eb4021045"
     else
-      url "https://github.com/razvandimescu/numa/releases/download/v0.25.2/numa-linux-x86_64.tar.gz"
-      sha256 "4f56da3ee872839db26b82510d047688b859dda15ecde10812cd24caafda292a"
+      url "https://github.com/razvandimescu/numa/releases/download/v0.25.3/numa-linux-x86_64.tar.gz"
+      sha256 "52e19175fb2ddf38d3b9c6887c3d427d1fc9e89285be00fcb706bafc50187319"
     end
   end
 
